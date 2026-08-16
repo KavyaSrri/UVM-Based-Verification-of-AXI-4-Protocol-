@@ -1,2 +1,2 @@
-# UVM-Based-Verification-of-AXI-4-Protocol-
+# Design and Verification of an AXI4 Protocol-
 ...
